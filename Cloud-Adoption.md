@@ -25,7 +25,7 @@ Initially we will set up some cloud networks through AWS VPC and test connectivi
 
 ### 3. Site-by-Site Replication  
 - Core network replication of on prem to cloud
-- Site-to-Site integration 
+- Site-to-Site integration & inter-service communication
 - Entire network structure implementation w/o all services
 
 ### 4. Full Feature Implementation & Testing
