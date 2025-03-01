@@ -21,6 +21,8 @@ According to the company's internal review, the following was found:
 - Components show risk of failure  
 - Not capable of support future tech directions - Need to upgrade infrastructure to support next 5-7 yrs  
 
+![image](https://github.com/user-attachments/assets/f4ca9d26-5f2b-40dd-b6f0-777caae7b055)
+
 
 ## Salto Canada
 Salto Canada is a salt mining and marketing company based in Alberta, Canada, with its primary products being table salt, fine evaporated salt, water conditioning salt, agricultural salt, and highway deicing salt. Salto Head office is located in Calgary, AB and an active mine site is in Wynyard, SK. 
@@ -87,9 +89,20 @@ IT:
 	- development (custom software tools, scripts, automation)  
 	- upgrades  
 
+### Current Issues  
+single broadcast domain, congestion, signs of failure  
 
+- sales: payments – security – vpn  
 
-![image](https://github.com/user-attachments/assets/f4ca9d26-5f2b-40dd-b6f0-777caae7b055)
+- no network isolation – poor performance 
+
+database reliability 
+
+inventory management 
+
+cameras for property management  
+
+logistics and productivity tracking  
 
 
 -----------------------------
