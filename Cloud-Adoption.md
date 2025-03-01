@@ -6,7 +6,7 @@ Adoption strategy
 Cloud value (elasticity, flexibility)  
 
 In order to migrate to the cloud, it is best to do it in stages.  
-First, we will build the user and group structure through IAM to enure all service activity is authorized and can be accounted for through log history. To ensure the reliability of the services provided, we will project milestones with testing of availability of data and service.  
+First, we will build the user and group hierarchical infrastructure through IAM to ensure all service activity is appropriately authorized and can be accounted for through log history. To ensure the reliability of the services provided, we will project milestones with testing of availability of data and service.  
 
 Initially we will set up some cloud networks through AWS VPC and test connectivity and user access from each site location. Next, we will begin to migrate data to the cloud. When ready to fully transfer data to the cloud the AWS Snowball is an effective mechanism for transferring large amounts of data.  
 
@@ -34,4 +34,36 @@ Event history
 Data lake 
 Trails
 
+
+## Migration Milestones
+
+### 1. Pilot - Initial Administration 
+- User Accounts  
+- Permissions  
+
+### 2. Network Connectivity & Testing
+- Baselining Connectivity Speeds
+- Confirming Permission Access Restrictions  
+
+### 3. Site-by-Site Replication  
+- Core network replication of on prem to cloud
+- Site-to-Site integration 
+- Entire network structure implementation w/o all services
+
+### 4. Full Feature Implementation & Testing
+- Launch all AWS Services for full functionality  
+- Testing of services integrations 
+
+### 5. Full Migration & Pre-Launch Roll-Out Testing
+- Mass upload of all local data to cloud storage
+- Final testing of infrastructure full functionality
+- Stress testing of availability and scaling elasticity
+
+### 6. Final Launch Roll-Out Delivered
+- Full system launched publicly online 
+- Public feedback & user troubleshooting
+
+## 7. Hand-off to Client 
+- Sign off documentation 
+- Establish future communications
 
