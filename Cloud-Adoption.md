@@ -1,4 +1,7 @@
 # On This Page
+- Cloud Adoption & Migration Strategy  
+- AWS Services Used   
+- Milestones to Cloud Project Completion  
 
 ## Cloud Adoption Strategy  
 
@@ -54,7 +57,7 @@ Trails
 - Launch all AWS Services for full functionality  
 - Testing of services integrations 
 
-### 5. Full Migration & Pre-Launch Roll-Out Testing
+### 5. Full Migration & Pre-Launch Testing
 - Mass upload of all local data to cloud storage
 - Final testing of infrastructure full functionality
 - Stress testing of availability and scaling elasticity
