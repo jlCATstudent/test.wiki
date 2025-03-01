@@ -1,3 +1,3 @@
 [[Home]]  
-[[Systems-Analysis]]  
-[[Network-Design]]  
+[[1. Systems Analysis | Systems-Analysis]]  
+[[2. Network Design | Network-Design]]  
