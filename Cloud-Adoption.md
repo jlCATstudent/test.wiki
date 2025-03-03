@@ -41,7 +41,7 @@ Initially we will set up some cloud networks through AWS VPC and test connectivi
 - Full system launched publicly online 
 - Public feedback & user troubleshooting
 
-## 7. Hand-off to Client 
+### 7. Hand-off to Client 
 - Sign off documentation 
 - Establish future communications
 
