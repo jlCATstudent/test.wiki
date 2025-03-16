@@ -15,7 +15,7 @@ MFA will be enforced
 
 In order to ensure security requests, compliance with 802.1X will be required on all devices. Any devices which currently do not support this standard will be decommissioned and removed from use.
 
-IGM and SNMP protocols will need to be allowed through the firewall with additional rules to ensure these protocols are only accepted from trusted and authenticated devices.
+IGMP and SNMP protocols will need to be allowed through the firewall with additional rules to ensure these protocols are only accepted from trusted and authenticated devices.
 
 Choose security level # of bits  
 
