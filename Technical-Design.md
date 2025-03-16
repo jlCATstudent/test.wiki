@@ -11,6 +11,12 @@
 - A test machine will be set up at each critical hop to ensure adherence to security protocols 
 - Upon completion of the testing phase, full site staging can begin 
 
+## Hardware 
+images of  
+- Servers
+- Switches
+- Personal Devices 
+
 
 ## Security  
 802.1X  
