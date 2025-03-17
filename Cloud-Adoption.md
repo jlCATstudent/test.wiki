@@ -3,11 +3,11 @@
 - Milestones to Cloud Project Completion  
 - AWS Services Used   
 
-## Cloud Adoption Strategy  
+## Cloud Value   
+Cloud value: elasticity, flexibility, high availability.  
+We will be utilizing Amazon Web Services (AWS) for potentially migrating all services to the cloud. The cloud offers us most of the features of on premises infrastructure but with additional benefits. It is very adaptable to changes, meaning that if there are times when things need to be scaled up or down, it can be done with the press of a button. To do this on a locally hosted server would require purchasing and installing all new hardware. Additionally because of this feature, if something causes a server to go down, it can be set up to automatically spin up a new one. This allows the service to have an almost 100% uptime guarantee. AWS calls it Nine-9's or 99.9999999% uptime, because 100% perfection would be unrealistic.
 
-Adoption strategy  
-Cloud value: elasticity, flexibility, high availability.  The cloud offers us most of the features of on premises infrastructure but with additional benefits. It is very adaptable to changes, meaning that if there are times when things need to be scaled up or down, it can be done with the press of a button. To do this on a locally hosted server would require purchasing and installing all new hardware. Additionally because of this feature, if something causes a server to go down, it can be set up to automatically spin up a new one. This allows the service to have an almost 100% uptime guarantee. They call it Nine-9's or 99.9999999% uptime, because 100% perfection would be unrealistic.
-
+## Cloud Adoption strategy   
 In order to migrate to the cloud, it is best to do it in stages.  
 First, we will build the user and group hierarchical infrastructure through IAM to ensure all service activity is appropriately authorized and can be accounted for through log history. To ensure the reliability of the services provided, we will project milestones with testing of availability of data and service.  
 
@@ -45,10 +45,11 @@ Initially we will set up some cloud networks through AWS VPC and test connectivi
 - Sign off documentation 
 - Establish future communications
 
-## AWS Services 
+## AWS Cloud Diagram 
 
 ![image](https://github.com/user-attachments/assets/0a1147a9-c274-4534-acd2-493f9f61ab40)
 
+## AWS Services 
 
 ### Compute
 - EC2 - Compute Processing
