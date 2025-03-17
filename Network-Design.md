@@ -1,12 +1,7 @@
 # In This Doc  
-
-## Requirements  
-
-- VPN b/n two current locations + accomodate future 'three'  
-- hw + sw required  
-- mapping out the TWO current, only prepping needs for 3 more locations western canada  
-- security + performance priority, relieve network congestion  
-- multiple solution drafts   
+- Current Network - The setup as it is currently.
+- Future Network 1 - Proposal diagram for network design 
+- Future Network 2 - alternative option 
 
 ## Current Network  
 
