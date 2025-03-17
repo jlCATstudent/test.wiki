@@ -47,6 +47,9 @@ Initially we will set up some cloud networks through AWS VPC and test connectivi
 
 ## AWS Services 
 
+![image](https://github.com/user-attachments/assets/0a1147a9-c274-4534-acd2-493f9f61ab40)
+
+
 ### Compute
 
 ### Network & VPC
