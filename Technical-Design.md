@@ -12,11 +12,7 @@
 - Upon completion of the testing phase, full site staging can begin 
 
 ## Hardware 
-images of  
-- Servers
-- Switches
-- Personal Devices 
-
+See [[Hardware | https://github.com/jlCATstudent/test/wiki/Hardware]]   section for hardware selection. 
 
 ## Security  
 802.1X Authentication - RADIUS Server via Network Access Server: Ensures secure network access by authenticating devices through a centralized RADIUS server.  
