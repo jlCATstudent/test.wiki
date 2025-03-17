@@ -27,7 +27,7 @@ Auditing Software - Splunk
 802.1k,v for AP Selection: Optimizes access point selection for improved network efficiency and user experience.  
 
 ## Storage  
-NAS - fibre channel vs. Regular: Fibre Channel offers high-speed, low-latency data transfers compared to regular network protocols.  
+Network Attached Storage - fibre channel vs. Regular: Fibre Channel offers high-speed, low-latency data transfers compared to regular network protocols.  
 
 
 ## By Layer  
