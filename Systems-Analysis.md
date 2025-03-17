@@ -89,30 +89,18 @@ IT:
 	- development (custom software tools, scripts, automation)  
 	- upgrades  
 
-### Current Issues  
+## Current Issues  
 single broadcast domain, congestion, signs of failure  
-
-- sales: payments – security – vpn  
-
+- sales: payments  
+– security – vpn  
 - no network isolation – poor performance 
 
 database reliability 
 
 inventory management 
 
-cameras for property management  
+security cameras and property management  
 
 logistics and productivity tracking  
 
 
------------------------------
-basic info
-2.1
-	- standard 110/220 AC power
-	- 19 inch racks
-	- edge nodes 802.3 + 802.3U for 10BaseT and 100BaseTX eth
-	- head office eth only
-
-2.2.3 IEEE 802.1Q vlan
-current environment each site is a single broadcast domain, with the exception of 
-areas where a certain number of ports are separated by a firewall. 
