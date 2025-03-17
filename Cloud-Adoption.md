@@ -51,23 +51,24 @@ Initially we will set up some cloud networks through AWS VPC and test connectivi
 
 
 ### Compute
+- EC2 - Elastic Compute 
+- Lambda - Serverless activation of services on demand
 
-### Network & VPC
+### Network
+- VPC - Virtual Container for organizing networks
+- Transit Gateway - Single service for interconnectivity of services routing
+- VPN - Peer-to-Peer connections 
 
 ### Storage
-	- S3
-	- Snowball
-	- Glacier 
+- S3 - Expandable single point of storage
+- Snowball - storage migration
+- Glacier - long term, low cost storage 
 
-### IAM
+## Security  
+- IAM Security Policies  
+- Firewall Rules - Secure ports and authorize IP requests
+- Security Groups - Security at the device level   
+- NACL - Network Access Control Lists - Security at the network level   
 
-### Security Groups
-
-### NACL
-
-incl. monitoring system for entire infrastructure 
-
-AWS cloudwatch + cloudtrail
-Event history
-Data lake 
-Trails
+## Monitoring System 
+AWS Cloudwatch + Cloudtrail    
