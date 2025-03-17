@@ -13,6 +13,12 @@
 
 ## Hardware 
 See [[Hardware | https://github.com/jlCATstudent/test/wiki/Hardware]]   section for hardware selection. 
+Currently available:
+	- standard 110/220 AC power  
+	- 19 inch racks  
+	- edge nodes 802.3 + 802.3U for 10BaseT and 100BaseTX eth  
+	- head office ethernet only  
+
 
 ## Security  
 - 802.1X Authentication - RADIUS Server via Network Access Server: Ensures secure network access by authenticating devices through a centralized RADIUS server.  
