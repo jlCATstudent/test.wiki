@@ -51,7 +51,7 @@ Initially we will set up some cloud networks through AWS VPC and test connectivi
 
 
 ### Compute
-- EC2 - Elastic Compute 
+- EC2 - Compute Processing
 - Lambda - Serverless activation of services on demand
 
 ### Network
@@ -64,11 +64,12 @@ Initially we will set up some cloud networks through AWS VPC and test connectivi
 - Snowball - storage migration
 - Glacier - long term, low cost storage 
 
-## Security  
+### Security  
 - IAM Security Policies  
 - Firewall Rules - Secure ports and authorize IP requests
 - Security Groups - Security at the device level   
 - NACL - Network Access Control Lists - Security at the network level   
 
-## Monitoring System 
-AWS Cloudwatch + Cloudtrail    
+### Monitoring System 
+- Cloudwatch - Monitoring and alerting  
+- Cloudtrail - Logging and Auditing   
