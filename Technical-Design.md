@@ -17,6 +17,8 @@ See [[Hardware | https://github.com/jlCATstudent/test/wiki/Hardware]]   section 
 ## Security  
 802.1X Authentication - RADIUS Server via Network Access Server: Ensures secure network access by authenticating devices through a centralized RADIUS server.  
 Auditing Software - Splunk
+Intrusion Detection - PaesslerPRTG
+VPN - Wireguard via Tailscale
 
 ## Performance  
 802.1r - Radio - Seamless Roaming - Field Techs: Facilitates uninterrupted connectivity by enabling smooth transitions between wireless access points.   
@@ -24,29 +26,6 @@ Auditing Software - Splunk
 
 ## Storage  
 Network Attached Storage - fibre channel vs. Regular: Fibre Channel offers high-speed, low-latency data transfers compared to regular network protocols.  
-
-
-## By Layer  
-### Layer 1  
-### Layer 2  
-	- Port security
-	- QoS
-	- IEEE 802.1Q Vlan
-	- Spanning tree
-	- IGMP
-	- Path diversity
-	- Mirroring
-### Layer 3  
-	- Routing protocols
-	- Traffic management
-	- Future IP
-	- Environment
-		○ Backup
-		○ Audit
-	- remote
-
-
-
 
 
 • Port Security: Protects against unauthorized access by limiting the devices that can connect to a network switch port.  
