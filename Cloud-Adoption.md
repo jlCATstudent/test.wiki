@@ -6,7 +6,7 @@
 ## Cloud Adoption Strategy  
 
 Adoption strategy  
-Cloud value (elasticity, flexibility)  
+Cloud value: elasticity, flexibility, high availability.  The cloud offers us most of the features of on premises infrastructure but with additional benefits. It is very adaptable to changes, meaning that if there are times when things need to be scaled up or down, it can be done with the press of a button. To do this on a locally hosted server would require purchasing and installing all new hardware. Additionally because of this feature, if something causes a server to go down, it can be set up to automatically spin up a new one. This allows the service to have an almost 100% uptime guarantee. They call it Nine-9's or 99.9999999% uptime, because 100% perfection would be unrealistic.
 
 In order to migrate to the cloud, it is best to do it in stages.  
 First, we will build the user and group hierarchical infrastructure through IAM to ensure all service activity is appropriately authorized and can be accounted for through log history. To ensure the reliability of the services provided, we will project milestones with testing of availability of data and service.  
