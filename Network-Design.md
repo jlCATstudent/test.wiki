@@ -1,7 +1,9 @@
 # In This Doc  
-- Current Network - The setup as it is currently.
+
 - Future Network 1 - Proposal diagram for network design 
 - Future Network 2 - alternative option 
+- Current Network - The setup as it is currently.
+- The network design framework used
 
 ## Future Network 1   
 Proposed Network Solution #1  
