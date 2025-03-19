@@ -45,5 +45,8 @@ Currently available:
 ## Storage  
 Network Attached Storage - fibre channel vs. Regular: Fibre Channel offers high-speed, low-latency data transfers compared to regular network protocols.  
 
+## IP Allocation 
+
+![image](https://github.com/user-attachments/assets/58f8ccb3-3ff9-4711-9068-d80370664d0e)
 
 
