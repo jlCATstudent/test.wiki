@@ -8,11 +8,20 @@
 ## Future Network 1   
 Proposed Network Solution #1  
 
+This solution utilizes the 3-Tier network design (see design framework section) for best security and performance. Traffic flow starts from the cloud at the top which could be an external connection from the internet. The user request is load balanced for an available web server that serves the company portal access to users. Once authenticated, the user can connect to the VOIP services for work communications, or to their workstations or to backend databases. 
+
+The diagram is organized into 3 sections: Access (light blue), Distribution (Yellow), and Core (red). Between each section is a security boundary, meaning additional authentication is required and robust firewall filtering is applied to ensure only certain users and resources can traverse the boundary. 
+
+The "sites" section can be replicated for each additional individual site premises. The data warehouse does not have an open WiFi access point as it is not necessary for site duties. 
+
 ![image](https://github.com/user-attachments/assets/483fccb9-a0fc-4b6b-953d-051c314e72ad)
 
 
 ## Future Network 2  
 Proposed Network Solution #2  
+
+With this design, the modularity is highlighted while really only exhibiting a 2-Tier structure. All traffic originates through the top "web access" layer, is then routed to the relevant destination. In this sense, the database warehouse is structured as if it were just an additional "site". Sites will have their own subnetworks to maintain segmentation of network traffic. 
+
 ![image](https://github.com/user-attachments/assets/c3fc6813-e84c-4f93-8deb-7ec6258043f2)
 
 ## Old Network  
