@@ -89,18 +89,4 @@ IT:
 	- development (custom software tools, scripts, automation)  
 	- upgrades  
 
-## Current Issues  
-single broadcast domain, congestion, signs of failure  
-- sales: payments  
-– security – vpn  
-- no network isolation – poor performance 
-
-database reliability 
-
-inventory management 
-
-security cameras and property management  
-
-logistics and productivity tracking  
-
 
