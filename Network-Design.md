@@ -17,3 +17,24 @@ Proposed Network Solution #2
 The 'flat' network currently in use. That poor VPN and that unfortunate firewall bearing all the connections at once. Everyone is communicating through the same data path, including those at the second site who have to traverse the same network as the head office, just to get access to their own data. 
 
 ![image](https://github.com/user-attachments/assets/238c29f9-e858-4f2a-8adc-02f73e8f5e33)
+
+
+### Network Design Framework
+
+
+There are proposals provided for two major differences in the architecture used. One proposal uses a 3-tier design, the other is 2-tier. The 3 tier will slightly improve security but will guarantee the greatest reliability and performance. The additional tier (known as the 'core' layer) is a powerful and high performant server networking cluster.  Data flow is guided through powerful switches such as in the Cisco Catalyst line with extremely high bandwidth and throughput. Hierarchical architectures such as this provides a optimization and greater control over the direct path for data transport which can also be monitoried for performance metrics and security. Having an additional layer of networking also provides an additional layer of security, further isolating critical infrastructure from external threats. 
+
+These benefits are still available for the 3-tier design to a lesser degree. There is still network segmentation between the first two layers and even subnetworks within the layers. Optimal network paths still improve performance by separating the external users and web services at the 'access' layer from the databases and security services in the internal 'distribution' layer. 
+
+Access Layer  
+This is where the user portal is located. It will need a load balancer that can spin up additional web-access servers to ensure availability during traffic spikes in activity and to reduce resource usage during quiet times. As this is mostly an internal network of resources for employees and company data, not public services, the busy times can easily be forecasted by testing and gathering usage data for baseline analytics. There will be expected spikes during shift start times and predictable quiet times during off hours. 
+
+Also, situated at the externally facing access layer will need to be strict security measures for credentials and authentication. MFA will be enforced to only spend resources on valid, authorized, legitimate users. For some services, short idle times will be used to ensure the number of connections stays relevant to the number of users needing immediate access to resources. 
+
+Distribution Layer  
+Once a user is authenticated and has access to their authorized account services, they will be funnelled through the VPN gateway to the relevant requested internal resources such as databases & storage, CRM, documents, etc. These resources are located in the Distribution Layer.
+
+Gateways, load balancers, network & resource monitors will be put in place to ensure traffic is going where it needs to go only while maintaining intercommunicability between the services as well. For example, someone from head office might need the most up-to-date information and does not want to wait until the scheduled update interval, so (if authorized) may want to log into a remote mining site's resources to get an update on the day's activity instead of waiting. Having the networks segmented but with VPN and gateways connected ensures that different sites and users can gain access when requested. 
+
+
+
