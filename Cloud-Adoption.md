@@ -1,5 +1,5 @@
 # On This Page
-- Cloud Adoption & Migration Strategy  
+- Cloud Value, Adoption & Migration Strategy  
 - Milestones to Cloud Project Completion  
 - AWS Services Used   
 
