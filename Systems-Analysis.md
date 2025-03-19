@@ -3,8 +3,8 @@
 
 # In This Doc
 - basic info on company infrastructure & sites  
-- current network (flat, etc - just high level description)  
-- personnel - distribution & roles (admin, it, field etc)  
+- current network  
+- personnel 
 
 
 ## Internal review  
