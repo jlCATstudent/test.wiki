@@ -1,7 +1,10 @@
 # On This Page
 - Technical Details of Client's Requirements
 - Installation Strategy  
-- Future Implementation & Value
+- Future Implementation & Value  
+- Hardware  
+- Security   
+- IP Allocation  
 
 ## Installation Strategy 
 - Each site will initiate installing the RADIUS server and authentication server to ensure security of users is established from the start.  
